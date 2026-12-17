@@ -1,6 +1,6 @@
 # minute-of-silence-ui-demo
 
-An interactive demo of the settings screen of [Minute of Silence](https://github.com/ChernegaSergiy/minute-of-silence) (branch `feature/test-ceremony-stop`) with the TEST / STOP button.
+An interactive demo of the settings screen of [Minute of Silence](https://github.com/khvylyna/minute-of-silence) (branch `feature/test-ceremony-stop`) with the TEST / STOP button.
 
 This is the app's **real frontend** (React 19 + Fluent UI) built to run in a browser. The Tauri backend is replaced with a mock, so nothing plays and nothing is saved.
 
