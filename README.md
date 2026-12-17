@@ -1,24 +1,17 @@
 # minute-of-silence-ui-demo
 
-An interactive demo of the settings screen of
-[Minute of Silence](https://github.com/ChernegaSergiy/minute-of-silence)
-(branch `feature/test-ceremony-stop`) with the TEST / STOP button.
+An interactive demo of the settings screen of [Minute of Silence](https://github.com/ChernegaSergiy/minute-of-silence) (branch `feature/test-ceremony-stop`) with the TEST / STOP button.
 
-This is the app's **real frontend** (React 19 + Fluent UI) built to run in a browser.
-The Tauri backend is replaced with a mock, so nothing plays and nothing is saved.
+This is the app's **real frontend** (React 19 + Fluent UI) built to run in a browser. The Tauri backend is replaced with a mock, so nothing plays and nothing is saved.
 
 ## Viewing
 
 Open `index.html` in Chrome or Edge, or enable GitHub Pages (Settings → Pages → `main` / root).
 
 - The TEST button starts a simulated test ceremony (60 s) and switches to STOP.
-- The visual overlay is off by default. To see the candle with the progress ring, turn on
-  the overlay switch in the settings and press TEST.
-- The ring in the overlay is an APNG that the app splits into frames with the Rust command
-  `decode_apng_frames`. The mock replaces it with `ImageDecoder`, so a Chromium-based
-  browser is required.
-- The UI is in Ukrainian, so the buttons read «ТЕСТ» / «СТОП». The app picks the language
-  from the browser locale.
+- The visual overlay is off by default. To see the candle with the progress ring, turn on the overlay switch in the settings and press TEST.
+- The ring in the overlay is an APNG that the app splits into frames with the Rust command `decode_apng_frames`. The mock replaces it with `ImageDecoder`, so a Chromium-based browser is required.
+- The UI is in Ukrainian, so the buttons read «ТЕСТ» / «СТОП». The app picks the language from the browser locale.
 
 ## Structure
 
@@ -42,5 +35,4 @@ python3 minute-of-silence-ui-demo/tools/screenshot.py                   # option
 
 ## Limitations
 
-This is not a screenshot of the real Tauri window: fonts (Segoe UI Variable), the window frame
-and system behavior may differ. For the app's license, see the main repository.
+This is not a screenshot of the real Tauri window: fonts (Segoe UI Variable), the window frame and system behavior may differ. For the app's license, see the main repository.
